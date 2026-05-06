@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Material 3 Tones (Primary: Indigo/Blue) */
+  --color-m3-primary: #3f51b5;
+  --color-m3-on-primary: #ffffff;
+  --color-m3-primary-container: #dce1ff;
+  --color-m3-on-primary-container: #001468;
+  
+  --color-m3-secondary: #5a5d72;
+  --color-m3-on-secondary: #ffffff;
+  --color-m3-secondary-container: #dfe1f9;
+  --color-m3-on-secondary-container: #171a2c;
+  
+  --color-m3-surface: #fdfbff;
+  --color-m3-on-surface: #1b1b1f;
+  --color-m3-surface-variant: #e2e2ec;
+  --color-m3-on-surface-variant: #45464f;
+  --color-m3-outline: #767680;
+}
